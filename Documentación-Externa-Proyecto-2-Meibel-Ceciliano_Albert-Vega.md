@@ -130,7 +130,9 @@ Ventana de mejores puntajes
 
 ![Imagen 13](https://i.imgur.com/nc176Xt.jpg)
 
+
 Segmento de código
+
 
 ![Imagen 14](https://i.imgur.com/Pdmd77K.jpg) del algoritmo Quicksort
 
