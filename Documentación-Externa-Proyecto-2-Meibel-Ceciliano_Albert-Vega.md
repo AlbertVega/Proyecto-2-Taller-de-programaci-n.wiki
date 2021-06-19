@@ -69,3 +69,19 @@ Registro de puntuaciones: cuando un jugador ingresa su nombre y procede a jugar 
 Se observa la pantalla de inicio, con su fondo, nombre del juego, botones para cada nivel y caja de texto
 
 ![Imagen 1](https://i.imgur.com/z4LsKTn.jpg)
+
+
+La imagen muestra la pantalla de about
+![Imagen 2](https://i.imgur.com/wXalZEV.jpg)
+
+
+Se inserta el jugador al nivel 1 
+![Imagen 3](https://i.imgur.com/udDG7Oe.jpg)
+
+
+Movimiento del jugador mediante las teclas direccionales 
+![Imagen 4](https://i.imgur.com/GLDUJCP.jpg)
+
+
+
+
