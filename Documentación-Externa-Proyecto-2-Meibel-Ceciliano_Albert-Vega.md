@@ -86,5 +86,37 @@ Movimiento del jugador mediante las teclas direccionales
 ![Imagen 4](https://i.imgur.com/GLDUJCP.jpg)
 
 
+Se añaden los enemigos a la pantalla de juego 
 
+![Imagen 5](https://i.imgur.com/A3BMA4h.jpg)
+
+
+Movimiento y posición al azar de los tiburones 
+
+![Imagen 6](https://i.imgur.com/QcyRnXk.jpg)
+
+
+Se coloca la puntuación tiempo transcurrido y vida del jugador, al nivel 1
+
+![Imagen 7](https://i.imgur.com/SI93kFQ.jpg)
+
+
+Colisión del jugador con un enemigo, viéndose reflejado en una vida menos 
+
+![Imagen 8](https://i.imgur.com/QzOQIzU.jpg)
+
+
+Se agrega el nombre del jugador en pantalla
+
+![Imagen 9](https://i.imgur.com/f3ZOLDx.jpg)
+
+
+Nivel 2 completo 
+
+![Imagen 10](https://i.imgur.com/ecGpv1g.jpg)
+
+
+Nivel 3 completo
+
+![Imagen 11](https://i.imgur.com/EH2F0gQ.jpg)
 
