@@ -136,3 +136,12 @@ Segmento de código del algoritmo Quicksort
 ![Imagen 14](https://i.imgur.com/Pdmd77K.jpg) 
 
 
+### **4.Referencias Bibliográficas:**
+
+Araya,L.(2021). Proyecto 2. Especificaciones segundo proyecto. https://tecdigital.tec.ac.cr/dotlrn/classes/E/CE1102/S-1-2021.CA.CE1102.3/evaluation/view//11/02/58/95/0/110259022?revision%5fid=110259022
+
+Flaticon. (s. f.). Flaticon, the largest database of free vector icons. https://www.flaticon.com/
+
+Ortiz Ordoñez, J. [John Ortiz Ordoñez (InfZero)]. (2020, 11 febrero). Python - Ejercicio 613: Crear una Función Personalizada para el Algoritmo de Ordenamiento Quicksort [Vídeo]. YouTube. https://www.youtube.com/watch?v=_8WxIOIsj7Y&feature=youtu.be
+
+
