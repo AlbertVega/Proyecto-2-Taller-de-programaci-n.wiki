@@ -20,7 +20,7 @@
 
 
 ***
-**Tabla de contenidos**
+### **Tabla de contenidos**
 
 1.Introducción..........................................3
 
@@ -50,14 +50,15 @@ En cuanto al movimiento del Jugador, se configura para que al presionar las tecl
 
 Es necesario señalar que se delimitaron los márgenes para que los sprites no se muevan infinitamente y salgan de la pantalla, se muestra el limite del margen inferior `if self.rect.bottom > HEIGTH:` `self.seed_y -=1` . Después de tener los limites definidos se programa para que cada vez que un enemigo choque con un extremo de la pantalla invierta su movimiento a otra posición aleatoria, para el primer nivel el rango que se utiliza es de `(1,4)` para el tiburón 1, y `(-2,5)` para el tiburón 2. Este mismo procedimiento se repite para el segundo y tercer nivel, la diferencia radica en los valores colocados y la cantidad de tiburones, pues en el nivel 1 se añaden 4 tiburones al grupo enemies_sprites, en el nivel 2 van 5 tiburones y finalmente en el nivel 3 se colocan 7 enemigos, con la finalidad de ir aumentando la dificultad.
 
-Mediante el mixer se inserta música ambiente a cada nivel y con sound se coloca el sonido de impacto que tiene cada tiburón al chocar con los bordes. El formato que se utiliza es mp3 y se define mediante  set_volume la intensidad con la cual sonará, en este caso se elige de 0.5.
+Mediante el `mixer` se inserta música ambiente a cada nivel y con `sound `se coloca el sonido de impacto que tiene cada tiburón al chocar con los bordes. El formato que se utiliza es mp3 y se define mediante `set_volume `la intensidad con la cual sonará, en este caso se elige de `0.5.`
 
-Por otra parte, se coloca el nombre del jugador mediante una variable global llamada playername, la cual podrá almacenar el texto que se introduce en la text_box  y colocarlo en cada nivel, a su vez es posiciona las vidas del jugador, el tiempo transcurrido que serán 60 segundos, esto se realiza haciendo una diferencia entre el tiempo que ha pasado y el que pasara, obteniendo el tiempo actual. En cuanto a la puntuación se decide que en el primer nivel estará igualada a los segundos, es decir que cuando se lleven 10 segundos tendrá una puntuación de 10 puntos, en el nivel 2 se irá aumentando el porcentaje de 3 en 3, y el ultimo nivel de 5 en 5.
+Por otra parte, se coloca el nombre del jugador mediante una variable global llamada `playername`, la cual podrá almacenar el texto que se introduce en la `text_box`  y colocarlo en cada nivel, a su vez se posiciona las vidas del jugador, el tiempo transcurrido que serán 60 segundos, esto se realiza haciendo una diferencia entre el tiempo que ha pasado y el que pasara, obteniendo el tiempo actual `actual_time= time.time() - start_time`. En cuanto a la puntuación se decide que en el primer nivel estará igualada a los segundos, es decir que cuando se lleven 10 segundos tendrá una puntuación de 10 puntos, en el nivel 2 se irá aumentando el porcentaje de 3 en 3, y el ultimo nivel de 5 en 5.
 
-Finalmente, teniendo el juego casi terminado se implementará el algoritmo de Quicksort para la parte de mejores puntajes, a continuación se explicará un poco de su funcionamiento y proceso..
+Finalmente, teniendo el juego casi terminado se implementará el algoritmo de Quicksort para la parte de mejores puntajes, a continuación se explicará un poco de este proceso: se efectuó la búsqueda de algún video que sirviera como inspiración para implementar el algoritmo al juego realizado, afortunadamente se hayo uno que se adapto justo a lo que se necesitaba, los créditos del autor se encuentran en su respectiva referencia bibliográfica.
+
+Una vez que se logra programar el algoritmo, se requiere hacer 3 variables globales más, las cuales corresponden a las puntuaciones obtenidas en el nivel 1, 2 y 3 respectivamente. De igual forma se crea una ventana de tkinter adicional, a la cual se puede acceder con el botón `puntajes` que aparece en la pantalla de inicio. 
+
+Registro de puntuaciones: cuando un jugador ingresa su nombre y procede a jugar los 3 niveles, ese texto ingresado se almacenará como se menciono anteriormente en la variable global `playername`, que luego se utilizara para el ordenamiento de los puntajes mas altos. Obtenidas las 3 puntuaciones, la suma de estas se guardara en `puntuación global` , ese valor final junto con el playername se colocan en una lista que será ordenada mediante el algoritmo quicksort, esto se hace con la ayuda de la función `def quick_sort(lista)` 
 
 
-
-
-
-
+ ### **3.Resultados:**
