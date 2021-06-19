@@ -36,6 +36,8 @@
 
 Como parte del desarrollo de un nuevo producto en una organización para la cual usted trabaja, se le encomendó a usted la creación de una aplicación prueba de concepto que permita comprobar las capacidades del producto. Mientras usted desarrolla dicha aplicación, la organización decide que sería conveniente realizar otra aplicación similar. Las pruebas a realizar tienen el propósito de evaluar el desempeño en escenarios en que la cantidad de elementos en pantalla es mayor, y no saben si esto puede tener un efecto significativo sobre el desempeño en comparación a otros computadores similares. Para el momento en que los requisitos para esta nueva aplicación de prueba son definidos, usted ya ha terminado la primera aplicación. Se considera que su experiencia le permitiría completar la nueva aplicación más rápidamente que otro de los trabajadores disponibles, por lo cual se le asigna a usted esta tarea.
 
+***
+
 ### **2.Secciones de código importantes:**
 
 Inicialmente se procede a leer con detalle las especificaciones técnicas del proyecto, así como las mecánicas que deben abarcarse, a nivel general debe desarrollarse un juego que permita a un jugador esquivar obstáculos, la temática a elegir es distinta que la anterior, pues se desea innovar e implementar la creatividad de los estudiantes, se elige un tema acuático, donde el jugador será representado por un pez, y los proyectiles a esquivar serán sus depredadores (tiburones). 
@@ -61,4 +63,10 @@ Una vez que se logra programar el algoritmo, se requiere hacer 3 variables globa
 Registro de puntuaciones: cuando un jugador ingresa su nombre y procede a jugar los 3 niveles, ese texto ingresado se almacenará como se menciono anteriormente en la variable global `playername`, que luego se utilizara para el ordenamiento de los puntajes mas altos. Obtenidas las 3 puntuaciones, la suma de estas se guardara en `puntuación global` , ese valor final junto con el playername se colocan en una lista que será ordenada mediante el algoritmo quicksort, esto se hace con la ayuda de la función `def quick_sort(lista)` 
 
 
+***
+
  ### **3.Resultados:**
+Se observa la pantalla de inicio, con su fondo, nombre del juego, botones para cada nivel y caja de texto
+
+
+
