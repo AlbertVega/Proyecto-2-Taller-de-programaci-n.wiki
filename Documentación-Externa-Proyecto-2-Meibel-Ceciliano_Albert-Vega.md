@@ -68,5 +68,4 @@ Registro de puntuaciones: cuando un jugador ingresa su nombre y procede a jugar 
  ### **3.Resultados:**
 Se observa la pantalla de inicio, con su fondo, nombre del juego, botones para cada nivel y caja de texto
 
-![Imagen 1](https://drive.google.com/file/d/1clfXifTQqiCCqWOEij6uhXVjNESw_pkQ/view?usp=sharing) 
-
+![Imagen 1](https://i.imgur.com/z4LsKTn.jpg)
